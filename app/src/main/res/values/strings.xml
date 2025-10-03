@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">30 dias App</string>
+
+    <string name="day_1">Día 1</string>
+    <string name="title_1">El miedo es el asesino de la mente</string>
+    <string name="description_1">No conocerás el miedo. El miedo es el asesino de la mente. El miedo es la pequeña muerte que conduce a la destrucción total. Afrontaré mi miedo. Permitiré que pase sobre mí y a través de mí. Y cuando haya pasado, giraré mi ojo interior para ver su camino. Allá donde el miedo ha ido, no habrá nada. Solo yo permaneceré.</string>
+
+    <string name="day_2">Día 2</string>
+    <string name="title_2">La especia debe fluir</string>
+    <string name="description_2">La especia melange es la sustancia más valiosa del universo. Extiende la vida, expande la consciencia. La especia es vital para los viajes espaciales.</string>
+
+    <string name="day_3">Día 3</string>
+    <string name="title_3">El misterio de la vida no es un problema a resolver</string>
+    <string name="description_3">El misterio de la vida no es un problema a resolver, sino una realidad a experimentar. Una proceso que no puede ser entendido deteniéndolo. Tenemos que fluir con el proceso. Tenemos que unirnos a él, fluir con él.</string>
+
+</resources>
